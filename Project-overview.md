@@ -1,2 +1,6 @@
 # Project overview
 ![Alt text](https://github.com/RemcoKuijpers/face_clustering/blob/master/Images/faceRecognition_overview.jpg)
+## OpenCV Face Recognition
+The first part uses OpenCV CascadeClassifier to detect faces in a live video stream from a webcam. The detected faces are saved by creating cropped images of the faces. These images are saved in the 'dataset' folder. The OpenCV CascadeClassifier gets retrained with the new images in the 'dataset' folder every time a new face is detected. In this way the amount of images in the 'dataset' folder is reduced because it's less likely that a known face gets saved twice. In practice it's possible that the OpenCV CascadeClassifier sees a new face in a known face when it's on a angle. There for a second program comes to play that's going to count the unique faces.
+## Dlib Chinese Face Clustering
+The second program does face detection over all the images in the 'dataset' folder using the dlib's face_recognition_model_v1. Then the unique faces get counted from the by dlib detected faces. At the end one picture per unique face gets saved in the 'output_folder' folder.
