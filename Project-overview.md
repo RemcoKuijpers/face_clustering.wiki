@@ -9,6 +9,7 @@ The second program does face detection over all the images in the 'dataset' fold
 tree --dirsfirst
 .
 ├── dataset
+│   └── face.0.jpg
 ├── face_recognition
 │   ├── trainer
 │   │   └── trainer.yml
@@ -20,11 +21,12 @@ tree --dirsfirst
 ├── Images
 │   └── faceRecognition_overview.jpg
 ├── output_folder
+│   └── face.0.jpg
 ├── dlib_face_recognition_resnet_model_v1.dat
 ├── face_clustering.py
 ├── README.md
 ├── runChineseWhispersClustering.sh
 └── shape_predictor_5_face_landmarks.dat
 
-5 directories, 12 files
+5 directories, 14 files
 ```
